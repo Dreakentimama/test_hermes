@@ -4,8 +4,8 @@ A small test repository created to verify the GitHub CLI workflow.
 
 ## Usage
 
-This repo currently contains a README and a `.gitignore` only. Add your
-project files here and commit them as needed.
+    python3 main.py
+    python3 main.py your-name
 
 ## License
 
